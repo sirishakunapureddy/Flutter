@@ -1,0 +1,30 @@
+Program1: 
+import 'package:flutter/material.dart'; 
+void main()=> runApp( 
+ MaterialApp( 
+ home:Scaffold( 
+ body:Center( 
+ child:TextField( 
+ decoration:InputDecoration(hintText:"Enter Text"), 
+ ), 
+ ), 
+ ), 
+ ), 
+);
+
+import 'package:flutter/material.dart'; 
+void main()=>runApp( 
+ MaterialApp( 
+ home:Scaffold( 
+ body:Center( 
+ child:DropdownButton<String>( 
+ value:'One', 
+ items:['One','Two','Three'] 
+ .map((e)=>DropdownMenuItem(value:e,child:Text(e))) 
+ .toList(), 
+ onChanged:(_){}, 
+ ), 
+ ), 
+ ), 
+ ), 
+);
